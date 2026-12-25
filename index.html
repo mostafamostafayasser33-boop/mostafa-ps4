@@ -4,17 +4,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>MOSTAFA PS4 | THE GAME STORE</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.60)),
+                url('img.jpg') center center / 350px auto no-repeat fixed;
+            background-color: #000;
+        }
+
+        #msgs {
+            text-align: center;
+            color: white;
+            font-size: 28px;
+        }
+
+        .brand {
+            text-align: center;
+            color: #b58aff;
+            margin: 15px;
+        }
+
+        .brand-footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 15px;
+        }
+
+        #crypto {
+            display: none;
+            text-align: center;
+            padding: 15px;
+        }
+
+        #crypto h1 {
+            overflow-wrap: anywhere;
+        }
+
+        #menu {
+            text-align: center;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
 </head>
 
 <body>
 
     <h1 id="msgs">MOSTAFA PS4 JAILBREAK</h1>
 
-    <h2 style="text-align:center; color:#b58aff;">
-        THE GAME STORE
-    </h2>
+    <h2 class="brand">THE GAME STORE</h2>
 
     <hr>
 
@@ -25,21 +71,29 @@
         </h1>
 
         <button class="btn btn-multi"
+            onmouseover="setMessage('GoldHEN Multi Firmware Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='g2all/index.html'">
             GoldHEN Multi Firmware
         </button>
 
         <button class="btn"
+            onmouseover="setMessage('PS4 5.05 Firmware Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='505/index.html'">
             5.05 Firmware
         </button>
 
         <button class="btn"
+            onmouseover="setMessage('PS4 6.72 GoldHEN Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='672goldhen/index.html'">
             6.72 GoldHEN
         </button>
 
         <button class="btn"
+            onmouseover="setMessage('PS4 6.72 Firmware Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='672/index.html'">
             6.72 Firmware
         </button>
@@ -47,11 +101,15 @@
         <br><br>
 
         <button class="btn"
+            onmouseover="setMessage('PS4 9.00 GoldHEN Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='900goldhen/index.html'">
             9.00 GoldHEN
         </button>
 
         <button class="btn"
+            onmouseover="setMessage('PS4 9.00 Firmware Host')"
+            onmouseout="resetMessage()"
             onclick="location.href='900v3/index.html'">
             9.00 Firmware
         </button>
@@ -59,33 +117,93 @@
         <br><br>
 
         <button class="btn"
+            onmouseover="setMessage('Restore Host to User Guide')"
+            onmouseout="resetMessage()"
             onclick="location.href='restore/index.html'">
             Restore Host
         </button>
 
-        <br><br><br>
+        <br><br>
 
-        <h1 style="color:#b58aff;">
-            MOSTAFA PS4
-        </h1>
+        <button class="btn btn-onln"
+            onclick="donations()"
+            style="margin-top:40px;">
+            For Donations
+        </button>
 
-        <h2 style="color:white;">
-            THE GAME STORE
-        </h2>
+        <div class="brand-footer">
 
-        <p>
-            Personal Edition
-        </p>
+            <h1 style="color:#b58aff;">
+                MOSTAFA PS4
+            </h1>
 
-        <p>
-            Custom branded interface by Mostafa.
-        </p>
+            <h2>THE GAME STORE</h2>
 
-        <p style="font-size:12px;">
-            Original project and components belong to their respective developers.
-        </p>
+            <p>Personal Edition</p>
+
+            <p>Custom branded interface by Mostafa.</p>
+
+            <p style="font-size:12px;">
+                Original project and components belong
+                to their respective developers.
+            </p>
+
+        </div>
 
     </div>
+
+    <div id="crypto">
+
+        <h1 style="font-size:18px;color:yellow;">
+            Donate with Bitcoin (BTC):
+        </h1>
+
+        <img src="btc.jpg" width="150" height="150">
+
+        <h1 style="font-size:18px;">
+            bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm
+        </h1>
+
+        <br>
+
+        <h1 style="font-size:18px;color:yellow;">
+            Donate with Ethereum (ETH):
+        </h1>
+
+        <img src="eth.jpg" width="150" height="150">
+
+        <h1 style="font-size:18px;">
+            0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c
+        </h1>
+
+        <button class="btn" onclick="load_menu()">
+            Return
+        </button>
+
+    </div>
+
+    <script>
+
+        function setMessage(message) {
+            document.getElementById("msgs").textContent = message;
+        }
+
+        function resetMessage() {
+            document.getElementById("msgs").textContent =
+                "MOSTAFA PS4 JAILBREAK";
+        }
+
+        function donations() {
+            document.getElementById("crypto").style.display = "block";
+            document.getElementById("menu").style.display = "none";
+        }
+
+        function load_menu() {
+            document.getElementById("menu").style.display = "block";
+            document.getElementById("crypto").style.display = "none";
+        }
+
+    </script>
 
 </body>
 </html>
