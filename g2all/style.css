@@ -1,3 +1,4 @@
+
 html {
     background-color: #080809;
     color: #ffffff;
@@ -13,28 +14,19 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
+
     background-color: #080809;
     background-image:
         linear-gradient(
-            90deg,
-            #080809 0%,
-            rgba(8, 8, 9, 0.85) 8%,
-            rgba(8, 8, 9, 0) 22%,
-            rgba(8, 8, 9, 0) 78%,
-            rgba(8, 8, 9, 0.85) 92%,
-            #080809 100%
+            rgba(8, 8, 9, 0.45),
+            rgba(8, 8, 9, 0.75)
         ),
-        linear-gradient(
-            180deg,
-            rgba(155, 20, 45, 0.48) 0%,
-            rgba(130, 16, 37, 0.34) 3.4%,
-            rgba(95, 12, 28, 0.20) 6.8%,
-            rgba(58, 8, 17, 0.09) 10.1%,
-            rgba(26, 4, 10, 0.03) 12.8%,
-            rgba(8, 8, 9, 0) 15%
-        );
-    background-position: center top;
+        url("img.jpg");
+
+    background-position: center;
     background-repeat: no-repeat;
+    background-size: cover;
+
     transform: translateZ(0);
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
@@ -60,7 +52,14 @@ hr {
     margin-right: auto;
     border: 0;
     height: 1px;
-    background: linear-gradient(to right, transparent, #76202f, #b52b43, #76202f, transparent);
+    background: linear-gradient(
+        to right,
+        transparent,
+        #76202f,
+        #b52b43,
+        #76202f,
+        transparent
+    );
 }
 
 #msgs::after {
@@ -74,9 +73,11 @@ hr {
     margin-left: -190px;
     z-index: -1;
     pointer-events: none;
+
     background:
         url("GoldHEN.svg") center no-repeat,
-        radial-gradient(circle closest-side,
+        radial-gradient(
+            circle closest-side,
             rgba(108, 23, 42, 1.000) 0%,
             rgba(108, 23, 42, 0.968) 10%,
             rgba(108, 23, 42, 0.876) 20%,
@@ -87,11 +88,12 @@ hr {
             rgba(108, 23, 42, 0.146) 70%,
             rgba(108, 23, 42, 0.062) 80%,
             rgba(108, 23, 42, 0.015) 90%,
-            rgba(108, 23, 42, 0.000) 100%);
+            rgba(108, 23, 42, 0.000) 100%
+        );
 }
 
 @media (orientation: portrait) {
     body {
-        background-size: 100% 100%, 100% 780px;
+        background-size: 100% 100%, cover;
     }
 }
